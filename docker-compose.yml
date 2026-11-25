@@ -73,7 +73,7 @@ services:
     image: vedph2020/minerva-app:6.0.0
     container_name: minerva-app
     ports:
-      - 4200:80
+      - 127.0.0.1:4200:80
     depends_on:
       - minerva-api
     networks:
