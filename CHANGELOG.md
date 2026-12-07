@@ -1,5 +1,7 @@
 # History
 
+## 6.0.1
+
 - 2026-12-03: updated Angular and packages.
 - 2026-11-16: updated Angular and packages.
 
