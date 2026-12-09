@@ -1,5 +1,7 @@
 # History
 
+- 2026-12-09: updated bibliography.
+
 ## 6.0.1
 
 - 2026-12-03: updated Angular and packages.
