@@ -1,5 +1,7 @@
 # History
 
+## 6.0.2
+
 - 2026-12-09: updated bibliography.
 
 ## 6.0.1

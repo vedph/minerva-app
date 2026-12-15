@@ -9,16 +9,16 @@ This is an Angular application (currently Angular 22), using the Pythia frontend
 3. build the Italian version of the app: `pnpm run build` (i.e. `ng build`, whose default configuration is `production`, localized in Italian). The output is in `dist/minerva/browser`, which is what the `Dockerfile` copies into the image.
 4. (once per development machine): ensure you have a buildx builder instance running that supports multi-arch:
 
-```sh
-docker buildx create --use --name multi-arch-builder || docker buildx use multi-arch-builder
-docker buildx inspect --bootstrap
-```
+    ```sh
+    docker buildx create --use --name multi-arch-builder || docker buildx use multi-arch-builder
+    docker buildx inspect --bootstrap
+    ```
 
 5. build for both platforms and push directly to Docker Hub (replace the version with the current one):
 
-```sh
-docker buildx build --platform linux/amd64,linux/arm64 -t vedph2020/minerva-app:6.0.1 -t vedph2020/minerva-app:latest --push .
-```
+    ```sh
+    docker buildx build --platform linux/amd64,linux/arm64 -t vedph2020/minerva-app:6.0.2 -t vedph2020/minerva-app:latest --push .
+    ```
 
 ## Localization
 
